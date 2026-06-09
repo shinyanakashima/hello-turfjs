@@ -4,42 +4,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Turf.js 距離計測 | MapLibre</title>
+  <title>Turf.js 距離計測 | React + MapLibre</title>
 </head>
 
 <body>
-  <div id="map"></div>
-
-  <div id="panel">
-    <h1>2点間の距離計測</h1>
-    <p class="hint">地図をクリックして地点A・地点Bを設定してください。</p>
-
-    <label class="basemap">
-      ベースマップ:
-      <select id="basemap">
-        <option value="osm">OpenStreetMap</option>
-        <option value="gsi-std">地理院 標準地図</option>
-        <option value="gsi-photo">地理院 衛星写真</option>
-      </select>
-    </label>
-
-    <dl id="result">
-      <dt>地点A</dt>
-      <dd id="pointA">未設定</dd>
-      <dt>地点B</dt>
-      <dd id="pointB">未設定</dd>
-      <dt>直線距離 (Turf / 球面)</dt>
-      <dd id="distTurf">—</dd>
-      <dt>測地線距離 (GeographicLib / 楕円体)</dt>
-      <dd id="distGeod">—</dd>
-      <dt>方位角 (A→B)</dt>
-      <dd id="azimuth">—</dd>
-    </dl>
-
-    <button id="reset" type="button">リセット</button>
-  </div>
-
-  <script type="module" src="/src/main.ts"></script>
+  <div id="root"></div>
+  <script type="module" src="/src/main.tsx"></script>
 </body>
 
 </html>
