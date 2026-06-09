@@ -1,0 +1,11 @@
+# Podman / Docker Compose 共通の開発環境定義。
+#   docker compose up   または   podman compose up
+services:
+  app:
+    build: .
+    ports:
+      - "5173:5173"
+    volumes:
+      - .:/app
+      - /app/node_modules
+    command: npm run dev

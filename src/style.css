@@ -1,0 +1,89 @@
+:root {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue",
+    "Hiragino Sans", "Noto Sans JP", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+#map {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+}
+
+#panel {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  z-index: 10;
+  width: 300px;
+  max-width: calc(100vw - 24px);
+  padding: 16px;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+#panel h1 {
+  margin: 0 0 8px;
+  font-size: 16px;
+}
+
+.hint {
+  margin: 0 0 12px;
+  font-size: 12px;
+  color: #555;
+}
+
+.basemap {
+  display: block;
+  margin-bottom: 12px;
+  font-size: 13px;
+}
+
+.basemap select {
+  width: 100%;
+  margin-top: 4px;
+  padding: 4px;
+}
+
+#result {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2px 0;
+  margin: 0 0 12px;
+  font-size: 13px;
+}
+
+#result dt {
+  font-weight: 600;
+  color: #333;
+}
+
+#result dd {
+  margin: 0 0 8px;
+  font-variant-numeric: tabular-nums;
+}
+
+#reset {
+  width: 100%;
+  padding: 8px;
+  font-size: 13px;
+  cursor: pointer;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background: #f7f7f7;
+}
+
+#reset:hover {
+  background: #ececec;
+}

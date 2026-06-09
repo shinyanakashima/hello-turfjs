@@ -1,0 +1,20 @@
+{
+  "name": "hello-turfjs",
+  "version": "0.1.0",
+  "description": "MapLibre + Turf.js で2点間の距離を計算する地図アプリ",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview --host"
+  },
+  "dependencies": {
+    "@turf/turf": "^7.1.0",
+    "geographiclib-geodesic": "^2.1.1",
+    "maplibre-gl": "^4.7.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3",
+    "vite": "^5.4.10"
+  }
+}
